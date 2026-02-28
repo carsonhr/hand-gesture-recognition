@@ -28,7 +28,3 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
-
-# Large files
-*.pdf
-!README.md

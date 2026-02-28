@@ -1,0 +1,28 @@
+[
+  {
+    "dataset": "NUS-II",
+    "classes": 10,
+    "samples": 1789,
+    "skipped": 211,
+    "params": 30346,
+    "model_size_kb": 123.2890625,
+    "train_seconds": 194.73578667640686,
+    "accuracy": 99.4413407821229,
+    "f1": 99.43953316759989,
+    "kappa": 0.9937727758982074,
+    "checkpoint": "/home/huangrui/.openclaw/workspace/gesture_recognition/models/NUS-II_paper_strict_model.pth"
+  },
+  {
+    "dataset": "ASL_Alphabet",
+    "classes": 29,
+    "samples": 64846,
+    "skipped": 22154,
+    "params": 30973,
+    "model_size_kb": 125.73828125,
+    "train_seconds": 4059.0021212100983,
+    "accuracy": 99.45258288357749,
+    "f1": 99.45135212506122,
+    "kappa": 0.9943184409136026,
+    "checkpoint": "/home/huangrui/.openclaw/workspace/gesture_recognition/models/ASL_Alphabet_paper_strict_model.pth"
+  }
+]

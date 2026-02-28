@@ -1,0 +1,94 @@
+========================================================================
+Paper Strict Reproduction: MediaPipe + 3xHLU (Fire+Shuffle+DWConv)
+========================================================================
+device=cpu
+mediapipe=0.10.18
+
+========================================================================
+Dataset: NUS-II
+Path: /home/huangrui/.openclaw/workspace/gesture_recognition/datasets/NUS Hand Posture dataset-II/Hand Postures
+========================================================================
+Error in cpuinfo: prctl(PR_SVE_GET_VL) failed
+  classes_kept=10
+  total_valid=1789, skipped=211
+  class_counts={'a': 196, 'b': 196, 'c': 185, 'd': 199, 'e': 176, 'f': 95, 'g': 168, 'h': 198, 'i': 181, 'j': 195}
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+  split train=1431 test=358
+  model params=30,346 (29.63 KB), size=123.29 KB
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1772197733.724310   37582 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1772197733.733414   37582 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+    Epoch   1/100 | loss=2.2910 | train_acc=15.09%
+    Epoch  10/100 | loss=0.6115 | train_acc=75.40%
+    Epoch  20/100 | loss=0.1267 | train_acc=97.00%
+    Epoch  30/100 | loss=0.0486 | train_acc=98.74%
+    Epoch  40/100 | loss=0.0306 | train_acc=99.58%
+    Epoch  50/100 | loss=0.0289 | train_acc=99.51%
+    Epoch  60/100 | loss=0.0307 | train_acc=99.37%
+    Epoch  70/100 | loss=0.0289 | train_acc=99.44%
+    Epoch  80/100 | loss=0.0316 | train_acc=99.37%
+    Epoch  90/100 | loss=0.0324 | train_acc=99.23%
+    Epoch 100/100 | loss=0.0251 | train_acc=99.72%
+  result acc=99.4413% f1=99.4395% kappa=0.993773
+  checkpoint: /home/huangrui/.openclaw/workspace/gesture_recognition/models/NUS-II_paper_strict_model.pth
+
+========================================================================
+Dataset: ASL_Alphabet
+Path: /home/huangrui/.openclaw/workspace/gesture_recognition/datasets/asl_alphabet_train/asl_alphabet_train
+========================================================================
+Detected 29 raw classes for ASL_Alphabet
+W0000 00:00:1772197929.871356   37581 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+  [ASL_Alphabet] class 1/29: A, valid=2218, elapsed=72.9s
+  [ASL_Alphabet] class 2/29: B, valid=2239, elapsed=146.9s
+  [ASL_Alphabet] class 3/29: C, valid=2030, elapsed=217.6s
+  [ASL_Alphabet] class 4/29: D, valid=2568, elapsed=293.6s
+  [ASL_Alphabet] class 5/29: E, valid=2334, elapsed=367.7s
+  [ASL_Alphabet] class 6/29: F, valid=2881, elapsed=447.6s
+  [ASL_Alphabet] class 7/29: G, valid=2447, elapsed=523.6s
+  [ASL_Alphabet] class 8/29: H, valid=2422, elapsed=599.8s
+  [ASL_Alphabet] class 9/29: I, valid=2424, elapsed=675.9s
+  [ASL_Alphabet] class 10/29: J, valid=2619, elapsed=753.5s
+  [ASL_Alphabet] class 11/29: K, valid=2704, elapsed=831.9s
+  [ASL_Alphabet] class 12/29: L, valid=2573, elapsed=908.1s
+  [ASL_Alphabet] class 13/29: M, valid=1671, elapsed=976.4s
+  [ASL_Alphabet] class 14/29: N, valid=1316, elapsed=1040.0s
+  [ASL_Alphabet] class 15/29: O, valid=2324, elapsed=1113.2s
+  [ASL_Alphabet] class 16/29: P, valid=2066, elapsed=1184.1s
+  [ASL_Alphabet] class 17/29: Q, valid=2154, elapsed=1255.4s
+  [ASL_Alphabet] class 18/29: R, valid=2563, elapsed=1332.7s
+  [ASL_Alphabet] class 19/29: S, valid=2586, elapsed=1409.9s
+  [ASL_Alphabet] class 20/29: T, valid=2377, elapsed=1485.9s
+  [ASL_Alphabet] class 21/29: U, valid=2527, elapsed=1562.4s
+  [ASL_Alphabet] class 22/29: V, valid=2558, elapsed=1639.4s
+  [ASL_Alphabet] class 23/29: W, valid=2484, elapsed=1715.0s
+  [ASL_Alphabet] class 24/29: X, valid=2203, elapsed=1788.1s
+  [ASL_Alphabet] class 25/29: Y, valid=2612, elapsed=1865.1s
+  [ASL_Alphabet] class 26/29: Z, valid=2404, elapsed=1940.4s
+  [ASL_Alphabet] class 27/29: del, valid=1781, elapsed=2010.9s
+  [ASL_Alphabet] class 28/29: nothing, valid=13, elapsed=2059.2s
+  [ASL_Alphabet] class 29/29: space, valid=1748, elapsed=2129.4s
+  classes_kept=29
+  total_valid=64846, skipped=22154
+  class_counts={'A': 2218, 'B': 2239, 'C': 2030, 'D': 2568, 'E': 2334, 'F': 2881, 'G': 2447, 'H': 2422, 'I': 2424, 'J': 2619, 'K': 2704, 'L': 2573, 'M': 1671, 'N': 1316, 'O': 2324, 'P': 2066, 'Q': 2154, 'R': 2563, 'S': 2586, 'T': 2377, 'U': 2527, 'V': 2558, 'W': 2484, 'X': 2203, 'Y': 2612, 'Z': 2404, 'del': 1781, 'nothing': 13, 'space': 1748}
+  split train=51876 test=12970
+  model params=30,973 (30.25 KB), size=125.74 KB
+    Epoch   1/100 | loss=2.3236 | train_acc=24.07%
+    Epoch  10/100 | loss=0.1042 | train_acc=97.08%
+    Epoch  20/100 | loss=0.0529 | train_acc=98.44%
+    Epoch  30/100 | loss=0.0431 | train_acc=98.83%
+    Epoch  40/100 | loss=0.0185 | train_acc=99.55%
+    Epoch  50/100 | loss=0.0173 | train_acc=99.55%
+    Epoch  60/100 | loss=0.0143 | train_acc=99.66%
+    Epoch  70/100 | loss=0.0130 | train_acc=99.69%
+    Epoch  80/100 | loss=0.0133 | train_acc=99.69%
+    Epoch  90/100 | loss=0.0123 | train_acc=99.71%
+    Epoch 100/100 | loss=0.0129 | train_acc=99.68%
+  result acc=99.4526% f1=99.4514% kappa=0.994318
+  checkpoint: /home/huangrui/.openclaw/workspace/gesture_recognition/models/ASL_Alphabet_paper_strict_model.pth
+
+========================================================================
+Summary
+========================================================================
+NUS-II         classes=10 samples=  1789 acc= 99.4413% f1= 99.4395% kappa=0.993773 size=123.29KB
+ASL_Alphabet   classes=29 samples= 64846 acc= 99.4526% f1= 99.4514% kappa=0.994318 size=125.74KB
+summary json: /home/huangrui/.openclaw/workspace/gesture_recognition/models/paper_strict_results.json
